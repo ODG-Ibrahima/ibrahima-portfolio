@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio d'Ibrahima Ouedraogo, développeur logiciel. Projets, compétences et contact.">
+  <meta name="theme-color" content="#0b1220">
+  <title>Ibrahima Ouedraogo | Développeur logiciel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a class="brand" href="#accueil" aria-label="Accueil">IO<span>.</span></a>
+      <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#apropos">À propos</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#contact" class="nav-contact">Me contacter <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="accueil">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> DISPONIBLE POUR APPRENDRE ET COLLABORER</p>
+        <h1>Bonjour, je suis<br><span>Ibrahima Ouedraogo.</span></h1>
+        <h2>Développeur logiciel</h2>
+        <p class="hero-text">Je transforme des idées en solutions numériques utiles. Je m'intéresse particulièrement à Python, au développement backend, à l'automatisation et aux systèmes Linux.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projets">Découvrir mes projets <span>↘</span></a>
+          <a class="button button-secondary" href="#contact">Me contacter</a>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/ODG-Ibrahima" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/ibrahima-ouedraogo-421b85216/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Photo professionnelle et illustration de code">
+        <div class="visual-glow"></div>
+        <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/profile.webp" alt="Portrait professionnel d’Ibrahima Ouedraogo"></div>
+        <div class="code-window">
+          <div class="window-bar"><div><i></i><i></i><i></i></div><span>developer.py</span></div>
+          <div class="code-content">
+            <p><span class="line-number">01</span><span class="purple">class</span> <span class="yellow">Developer</span>:</p>
+            <p><span class="line-number">02</span>&nbsp;&nbsp;<span class="blue">name</span> = <span class="green">"Ibrahima"</span></p>
+            <p><span class="line-number">03</span>&nbsp;&nbsp;<span class="blue">role</span> = <span class="green">"Software Developer"</span></p>
+            <p><span class="line-number">04</span>&nbsp;&nbsp;<span class="purple">def</span> <span class="yellow">learn</span>(self):</p>
+            <p><span class="line-number">05</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="purple">return</span> <span class="green">"Every day"</span></p>
+            <p><span class="line-number">06</span></p>
+            <p><span class="line-number">07</span><span class="comment"># Build. Learn. Improve.</span></p>
+            <p><span class="line-number">08</span><span class="cursor"></span></p>
+          </div>
+        </div>
+        <div class="floating-tag tag-python">Python</div>
+        <div class="floating-tag tag-linux">Linux <span>●</span></div>
+      </div>
+      <a class="scroll-cue" href="#apropos">FAIRE DÉFILER <span>↓</span></a>
+    </section>
+
+    <section class="section container" id="apropos">
+      <div class="section-heading">
+        <p class="eyebrow">01 / QUI SUIS-JE ?</p>
+        <h2>À propos <span>de moi</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-lead"><p>La programmation est pour moi un moyen de comprendre les problèmes et de construire des solutions concrètes.</p></div>
+        <div class="about-detail">
+          <p>Je suis étudiant en informatique et développeur logiciel en progression. J'aime apprendre par la pratique, expérimenter de nouvelles technologies et améliorer la qualité de mes réalisations.</p>
+          <p>Je travaille notamment avec Python et les outils du développement web. Je développe aussi mes connaissances en backend, bases de données et environnement Linux.</p>
+          <div class="about-facts">
+            <div><strong>01</strong><span>Apprentissage continu</span></div>
+            <div><strong>02</strong><span>Projets pratiques</span></div>
+            <div><strong>03</strong><span>Résolution de problèmes</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="competences">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">02 / MON ENVIRONNEMENT</p>
+          <h2>Compétences & <span>technologies</span></h2>
+          <p class="section-intro">Les outils que j'utilise ou que j'explore actuellement dans mon parcours.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-icon">Py</div><h3>Python</h3><p>Programmation, scripts et automatisation.</p><span class="skill-level">Pratique régulière</span></article>
+          <article class="skill-card"><div class="skill-icon">API</div><h3>Backend & API</h3><p>Découverte et pratique avec FastAPI.</p><span class="skill-level learning">En apprentissage</span></article>
+          <article class="skill-card"><div class="skill-icon">SQL</div><h3>Bases de données</h3><p>Modélisation et utilisation de SQLite.</p><span class="skill-level">Notions pratiques</span></article>
+          <article class="skill-card"><div class="skill-icon">&lt;/&gt;</div><h3>Web</h3><p>HTML, CSS et JavaScript.</p><span class="skill-level">Pratique</span></article>
+          <article class="skill-card"><div class="skill-icon">⌘</div><h3>Linux</h3><p>Ligne de commande et exercices pratiques.</p><span class="skill-level learning">En progression</span></article>
+          <article class="skill-card"><div class="skill-icon">Git</div><h3>Git & GitHub</h3><p>Gestion de versions et partage de projets.</p><span class="skill-level">Pratique</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projets">
+      <div class="section-heading">
+        <p class="eyebrow">03 / CE QUE JE CONSTRUIS</p>
+        <h2>Quelques <span>projets</span></h2>
+        <p class="section-intro">Une sélection de projets pratiques. Les descriptions pourront être ajustées à partir des dépôts et de leurs fonctionnalités exactes.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card project-featured">
+          <div class="project-top"><span class="project-number">01</span><span class="project-type">AUTOMATISATION · PYTHON</span></div>
+          <h3>Trieur de téléchargements</h3>
+          <p>Un outil Python destiné à organiser automatiquement les fichiers d'un dossier selon leur type, afin de garder un espace de téléchargement plus ordonné.</p>
+          <div class="tags"><span>Python</span><span>pathlib</span><span>shutil</span><span>watchdog</span></div>
+          <a class="project-link" href="https://github.com/ODG-Ibrahima/trieur-telechargements" target="_blank" rel="noopener noreferrer">Voir le dépôt <span>↗</span></a>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-number">02</span><span class="project-type">APPLICATION DE GESTION</span></div>
+          <h3>Gestion de stocks de motos</h3>
+          <p>Application de bureau pour gérer des modèles de motos, suivre les stocks et enregistrer les ventes.</p>
+          <div class="tags"><span>Python</span><span>Tkinter</span><span>SQLite</span></div>
+          <a class="project-link" href="https://github.com/ODG-Ibrahima" target="_blank" rel="noopener noreferrer">Voir sur GitHub <span>↗</span></a>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-number">03</span><span class="project-type">DÉVELOPPEMENT WEB</span></div>
+          <h3>Boutique en ligne de démonstration</h3>
+          <p>Projet web de pratique pour travailler la structure des pages, la mise en forme et les interactions côté navigateur.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <a class="project-link" href="https://github.com/ODG-Ibrahima" target="_blank" rel="noopener noreferrer">Voir sur GitHub <span>↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="parcours">
+      <div class="container journey">
+        <div class="section-heading">
+          <p class="eyebrow">04 / EN CONTINU</p>
+          <h2>Mon parcours <span>d'apprentissage</span></h2>
+        </div>
+        <div class="journey-content">
+          <div class="journey-item"><span class="journey-dot"></span><div><h3>Informatique</h3><p>Études et approfondissement des fondamentaux du développement logiciel.</p></div></div>
+          <div class="journey-item"><span class="journey-dot"></span><div><h3>Backend & développement web</h3><p>Consolidation de Python, découverte de FastAPI et création de projets web.</p></div></div>
+          <div class="journey-item"><span class="journey-dot"></span><div><h3>Linux & cybersécurité</h3><p>Pratique de la ligne de commande et progression à travers les exercices Bandit d'OverTheWire.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <p class="eyebrow">05 / PRENONS CONTACT</p>
+      <h2>Un projet ou une idée ?<br><span>Échangeons.</span></h2>
+      <p class="contact-text">Retrouve mes activités et mes projets sur mes profils professionnels.</p>
+      <div class="contact-actions">
+        <a class="button button-primary" href="https://www.linkedin.com/in/ibrahima-ouedraogo-421b85216/" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a>
+        <a class="button button-secondary" href="https://github.com/ODG-Ibrahima" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner"><a class="brand" href="#accueil">IO<span>.</span></a><p>© <span id="year"></span> Ibrahima Ouedraogo. Réalisé avec HTML, CSS & JavaScript.</p><a href="#accueil">Retour en haut ↑</a></div>
+  </footer>
+</body>
+</html>
